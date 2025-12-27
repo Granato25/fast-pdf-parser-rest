@@ -1,0 +1,58 @@
+{
+    "info": {
+        "_postman_id": "da66ac88-4384-47e1-8720-6d0918731006",
+        "name": "Fast PDF Parser",
+        "description": "Minimal collection to parse PDF files to JSON.",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Parse PDF → JSON",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "x-rapidapi-key",
+                        "value": "{{FASTPDF_API_KEY}}",
+                        "type": "text"
+                    },
+                    {
+                        "key": "x-rapidapi-host",
+                        "value": "ultra-fast-pdf-to-json-bounding-boxes.p.rapidapi.com",
+                        "type": "text"
+                    }
+                ],
+                "body": {
+                    "mode": "formdata",
+                    "formdata": [
+                        {
+                            "key": "file",
+                            "type": "file",
+                            "src": []
+                        }
+                    ]
+                },
+                "url": {
+                    "raw": "{{FASTPDF_ENDPOINT}}",
+                    "host": [
+                        "{{FASTPDF_ENDPOINT}}"
+                    ]
+                },
+                "description": "Uploads a PDF and returns structural JSON with bounding boxes."
+            },
+            "response": []
+        }
+    ],
+    "variable": [
+        {
+            "key": "FASTPDF_ENDPOINT",
+            "value": "https://ultra-fast-pdf-to-json-bounding-boxes.p.rapidapi.com/parse",
+            "type": "string"
+        },
+        {
+            "key": "FASTPDF_API_KEY",
+            "value": "YOUR_API_KEY",
+            "type": "string"
+        }
+    ]
+}
